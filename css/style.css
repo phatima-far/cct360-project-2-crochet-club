@@ -34,3 +34,7 @@ body { font-family: Arial, sans-serif; }
 [data-bs-theme="dark"] .site-header, [data-bs-theme="dark"] .site-footer { border-color: #665461; }
 :focus-visible { outline: 3px solid #ad6a8b; outline-offset: 3px; }
 @media (max-width: 767px) { .facts-grid { grid-template-columns: 1fr; } .hero-panel { padding: 18px; } }
+[data-bs-theme="dark"] .fact {
+  background: #574353;
+  color: #ffffff;
+}
