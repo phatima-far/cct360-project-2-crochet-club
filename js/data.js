@@ -7,5 +7,17 @@ const items = [
   { id: 5, title: "Reading patterns", category: "Beginner", description: "Crochet patterns can look confusing at first. Learn what the short forms actually mean.", image: "images/patterns.svg", alt: "Illustration of a crochet pattern page beside yarn", bring: "A pattern you'd like to understand.", detail: "Pick a simple pattern, go through the abbreviations and practise keeping track of your rows.", tip: "A sticky note helps you remember which row you are on." },
   { id: 6, title: "Yarn swap", category: "Community", description: "Got leftover yarn you are not using? Swap it for a colour you might actually use.", image: "images/swap.svg", alt: "Illustration of yarn balls in several colours", bring: "Clean leftover yarn you no longer need.", detail: "Share leftover yarn and talk about what you could make with it. Small amounts can still be useful for little projects.", tip: "Keep the yarn label so you know what weight it is." },
   { id: 7, title: "Mini crochet gifts", category: "Projects", description: "Not every project has to take weeks. Try a coaster or bookmark you can finish sooner.", image: "images/squares.svg", alt: "Illustration of a small handmade crochet square", bring: "A small amount of yarn and your favourite hook.", detail: "A little coaster or bookmark is a nice way to practise without committing to a big project.", tip: "One simple shape is plenty for your first try." },
-  { id: 8, title: "Finish-it session", category: "Social", description: "That project you started ages ago? This is your sign to pick it up again.", image: "images/chat.svg", alt: "Illustration of yarn ready for an unfinished crochet project", bring: "A work-in-progress and any notes for it.", detail: "Bring a work-in-progress, figure out where you left off and make a bit more progress while chatting.", tip: "A progress photo is nice to look back on later." }
+  { id: 8, title: "Finish-it session", category: "Social", description: "That project you started ages ago? This is your sign to pick it up again.", image: "images/chat.svg", alt: "Illustration of yarn ready for an unfinished crochet project", bring: "A work-in-progress and any notes for it.", detail: "Bring a work-in-progress, figure out where you left off and make a bit more progress while chatting.", tip: "A progress photo is nice to look back on later." },
+
+  {
+    id: 9,
+    title: "Crochet coasters",
+    category: "Projects",
+    description: "Make a little coaster for your desk or coffee table. It is a fun project if you want something small to start with.",
+    image: "images/squares.svg",
+    alt: "Illustration of a crochet square",
+    bring: "Cotton yarn and a crochet hook.",
+    detail: "Start with a small square and practise keeping the edges even. You can make a matching set if you have extra yarn.",
+    tip: "Try using two colours to make your coaster stand out."
+  }
 ];
