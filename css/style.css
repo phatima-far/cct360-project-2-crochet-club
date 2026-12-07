@@ -1,0 +1,36 @@
+/* Campus Crochet Club colours and spacing, matched to the Figma style guide. */
+:root {
+  --club-plum: #74445c;
+  --club-cream: #fbf7f2;
+  --club-pink: #f0dfe4;
+  --club-ink: #302832;
+  --club-space: 24px;
+  --club-radius: 18px;
+  --bs-primary-bg: #74445c;
+  --bs-primary-fg: #74445c;
+  --bs-primary-fg-emphasis: #542c41;
+  --bs-primary-border: #74445c;
+  --bs-primary-focus-ring: #74445c;
+  --bs-primary-contrast: #ffffff;
+}
+.btn-solid.theme-primary { --bs-theme-bg: #74445c; --bs-theme-border: #74445c; --bs-theme-contrast: #ffffff; }
+body { font-family: Arial, sans-serif; }
+.site-header { border-bottom: 1px solid #d7c9cd; }
+.hero-panel { background: var(--club-pink); border-radius: var(--club-radius); padding: 28px; }
+.section-heading { margin-top: 36px; margin-bottom: 16px; }
+.small-label { color: #74445c; font-size: 14px; font-weight: bold; }
+.workshop-card img { height: 195px; object-fit: cover; }
+.workshop-card .card-body { gap: 8px; }
+.workshop-card .card-body .mt-auto { display: flex; gap: 12px; flex-wrap: wrap; }
+.filter-btn.is-active, .save-btn.is-saved { outline: 3px solid #e3abc4; outline-offset: 2px; }
+/* One custom CSS Grid for the detail page facts. */
+.facts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.fact { padding: 16px; border-radius: 12px; background: #f2e8eb; color: #302832; }
+/* One custom Flexbox layout for the footer. */
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.site-footer { margin-top: 52px; padding: 24px 0; border-top: 1px solid #d7c9cd; }
+[data-bs-theme="dark"] .hero-panel { background: #42323d; }
+[data-bs-theme="dark"] .small-label { color: #e9bcd0; }
+[data-bs-theme="dark"] .site-header, [data-bs-theme="dark"] .site-footer { border-color: #665461; }
+:focus-visible { outline: 3px solid #ad6a8b; outline-offset: 3px; }
+@media (max-width: 767px) { .facts-grid { grid-template-columns: 1fr; } .hero-panel { padding: 18px; } }
